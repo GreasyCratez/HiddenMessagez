@@ -1,0 +1,28 @@
+{
+  "name": "Hidden Messagez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.3.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "HdMs",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "HIDDENMSG",
+  "knobs": [
+    { "parameter": 1, "label": "Size" },
+    { "parameter": 2, "label": "Chaos" },
+    { "parameter": 3, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Feedback" },
+    { "parameter": 5, "label": "Tone" },
+    { "parameter": 6, "label": "Smear" }
+  ],
+  "file32": "VST/hidden-messagez-arm32.so",
+  "file64": "VST/hidden-messagez-arm64.so",
+  "description": "Chaotic reverser: plays the last chunk of your audio backwards, over and over, with random chunk lengths, pitch jumps, skips and forward chunks. Size, Chaos, Feedback, Tone, Smear, Mix, tempo sync, and a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "hidden-messagez",
+  "kind": "effect",
+  "style": "glitch-performance",
+  "family": "Loop",
+  "tags": ["reverser", "glitch", "chaos", "tempo-sync", "circuit-bent", "pedal-style"],
+  "clap": ["audio-effect", "glitch", "delay", "stereo"],
+  "vst3": "Fx|Delay"
+}
