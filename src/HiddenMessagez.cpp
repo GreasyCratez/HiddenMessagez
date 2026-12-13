@@ -18,10 +18,11 @@
 //   Engage                   the footswitch (appended in 0.2.0): Off = true bypass (dry) through a 5 ms ramp
 //   BENT: Xtal Rot Addr Stick Ghost Howl RAM, and Bend (the master; Off = the stock effect, bit for bit)
 //
-// No threads, no host calls, no allocation in process(); the effect reports no latency (a reverse chunk is built from
+// No threads, no host calls (except the report after a preset pick, gc_preset_report.h), no allocation in process(); the effect reports no latency (a reverse chunk is built from
 // audio that has already arrived). The MPC gives effects no MIDI, so there is no MIDI code.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "hm_engine.h"
 #include "hm_params.h"
 
@@ -72,7 +73,7 @@ public:
         info.name = "Hidden Messagez";
         info.vendor = "GreasyCratez";
         info.uniqueId = MPC_FOURCC('H', 'd', 'M', 's');
-        info.version = 200;            // 0.2.0
+        info.version = 3010;
         info.isInstrument = false;
         info.numInputs = 2;
         info.numOutputs = 2;
@@ -187,4 +188,4 @@ private:
     float sr_ = 48000.0f;
 };
 
-MPC_PLUGIN_ENTRY(HiddenMessagez)
+GC_PLUGIN_ENTRY(HiddenMessagez)

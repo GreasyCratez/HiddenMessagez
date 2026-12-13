@@ -8,7 +8,7 @@
   "summary": "Chaotic reverser: plays the last chunk of your audio backwards, over and over, with random chunk lengths, pitch jumps, skips and forward chunks. Size, Chaos, Feedback, Tone, Smear, Mix and tempo sync. A circuit-bent page adds bends and re-patches the signal path.",
   "style": "glitch-performance",
   "tags": [
-    "reverser",
+    "reverse",
     "glitch",
     "chaos",
     "tempo-sync",
