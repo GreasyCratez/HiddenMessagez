@@ -159,6 +159,7 @@ MIT, Copyright (c) 2026 GreasyCratez ([LICENSE](LICENSE)).
 
 ## Changes
 
+* **0.4.1** (2026-12-31): the PEDAL page lies on a butcher-block desk with wood showing round the pedal and the deck. Skin only.
 * **0.4.0** (2026-12-14): the PEDAL page is a 3D pedal with a control deck (see Skin), with the Greasy.wtf mark. Skin only: sound, parameters, programs, Q-Links and the BENT page are unchanged.
 * **0.3.1** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.3.0** (2026-12-06): first public release. The BENT page is redrawn as the mod bay, and a new Patch parameter
